@@ -14,11 +14,11 @@ x install wtf
 
 ## 代码洞察
 
-合计: **36,009** 行代码（覆盖前 5 种语言、共 **516** 个文件）。
+合计: **36,373** 行代码（覆盖前 5 种语言、共 **518** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 35,495 | 2,094 | 8,043 | 504 |
+| Go | 35,859 | 2,105 | 8,114 | 506 |
 | Yaml | 356 | 25 | 2 | 8 |
 | Makefile | 85 | 56 | 30 | 1 |
 | Pan | 65 | 0 | 9 | 2 |
@@ -42,44 +42,44 @@ x install wtf
 
 ## 发布
 
-- **最新版本**: `v0.51.0` (2026-09-29)
-- **最近提交**: 2026-09-29
+- **最新版本**: `v0.51.1` (2026-11-28)
+- **最近提交**: 2026-11-28
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 17,158 · **Fork**: 864 · **开放 issue**: 586 · **贡献者**: 169
+- **Star**: 17,158 · **Fork**: 864 · **开放 issue**: 586 · **贡献者**: 170
 
 ## 累计统计
 
-- **发布数**: 79 · **已合并 PR**: 1086 · **开放 PR**: 59 · **已关闭 issue**: 538 · **开放 issue**: 48 · **提交数**: 3740
+- **发布数**: 80 · **已合并 PR**: 1097 · **开放 PR**: 49 · **已关闭 issue**: 540 · **开放 issue**: 46 · **提交数**: 3751
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 1 | 0 | 14 | 0 | 1 | 0 |
-| 90d | 2026-08-30 | 1 | 7 | 15 | 0 | 4 | 16 |
-| last180d | 2026-06-01 | 2 | 53 | 52 | 0 | 7 | 62 |
-| 360d | 2025-12-03 | 5 | 130 | 59 | 3 | 9 | 135 |
-| last720d | 2024-12-08 | 12 | 274 | 59 | 19 | 26 | 289 |
+| 30d | 2026-10-30 | 1 | 4 | 0 | 0 | 0 | 11 |
+| last60d | 2026-09-30 | 1 | 7 | 0 | 1 | 0 | 11 |
+| 90d | 2026-08-31 | 2 | 17 | 5 | 2 | 2 | 27 |
+| last180d | 2026-06-02 | 3 | 64 | 42 | 2 | 5 | 73 |
+| 360d | 2025-12-04 | 6 | 141 | 49 | 5 | 7 | 146 |
+| last720d | 2024-12-09 | 13 | 285 | 49 | 21 | 24 | 300 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tessera--v0.51.0--darwin-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--darwin-amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
-| [tessera--v0.51.0--darwin-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--darwin-arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
-| [tessera--v0.51.0--linux-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
-| [tessera--v0.51.0--linux-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
-| [tessera--v0.51.0--linux-armv7.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-armv7.tar.gz) | 20.4 MiB | `native/linux/arm` |
-| [tessera_0.51.0_checksums.txt](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera_0.51.0_checksums.txt) | 999 B | `other` |
-| [wtf_0.51.0_darwin_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_darwin_amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
-| [wtf_0.51.0_darwin_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_darwin_arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
-| [wtf_0.51.0_linux_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
-| [wtf_0.51.0_linux_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
-| [wtf_0.51.0_linux_armv6.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_armv6.tar.gz) | 20.5 MiB | `native/linux/arm` |
+| [tessera--v0.51.1--linux-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
+| [tessera--v0.51.1--linux-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
+| [tessera--v0.51.1--linux-armv7.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-armv7.tar.gz) | 20.4 MiB | `native/linux/arm` |
+| [tessera--v0.51.1--macos-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
+| [tessera--v0.51.1--macos-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
+| [tessera_0.51.1_checksums.txt](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera_0.51.1_checksums.txt) | 997 B | `other` |
+| [wtf_0.51.1_darwin_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
+| [wtf_0.51.1_darwin_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
+| [wtf_0.51.1_linux_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
+| [wtf_0.51.1_linux_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
+| [wtf_0.51.1_linux_armv6.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_armv6.tar.gz) | 20.5 MiB | `native/linux/arm` |
 
 ## 改进这些数据
 
@@ -90,4 +90,4 @@ wtf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:45:28Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:32:34Z._

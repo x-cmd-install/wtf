@@ -14,11 +14,11 @@ x install wtf
 
 ## Code insight
 
-Total: **36,009** lines of code across **516** files in the top 5 languages.
+Total: **36,373** lines of code across **518** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 35,495 | 2,094 | 8,043 | 504 |
+| Go | 35,859 | 2,105 | 8,114 | 506 |
 | Yaml | 356 | 25 | 2 | 8 |
 | Makefile | 85 | 56 | 30 | 1 |
 | Pan | 65 | 0 | 9 | 2 |
@@ -42,44 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.51.0` (2026-09-29)
-- **Last commit**: 2026-09-29
+- **Latest**: `v0.51.1` (2026-11-28)
+- **Last commit**: 2026-11-28
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 17,158 · **Forks**: 864 · **Open issues**: 586 · **Contributors**: 169
+- **Stars**: 17,158 · **Forks**: 864 · **Open issues**: 586 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1086 · **Open PRs**: 59 · **Closed issues**: 538 · **Open issues**: 48 · **Commits**: 3740
+- **Releases**: 80 · **Merged PRs**: 1097 · **Open PRs**: 49 · **Closed issues**: 540 · **Open issues**: 46 · **Commits**: 3751
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 1 | 0 | 14 | 0 | 1 | 0 |
-| 90d | 2026-08-30 | 1 | 7 | 15 | 0 | 4 | 16 |
-| last180d | 2026-06-01 | 2 | 53 | 52 | 0 | 7 | 62 |
-| 360d | 2025-12-03 | 5 | 130 | 59 | 3 | 9 | 135 |
-| last720d | 2024-12-08 | 12 | 274 | 59 | 19 | 26 | 289 |
+| 30d | 2026-10-30 | 1 | 4 | 0 | 0 | 0 | 11 |
+| last60d | 2026-09-30 | 1 | 7 | 0 | 1 | 0 | 11 |
+| 90d | 2026-08-31 | 2 | 17 | 5 | 2 | 2 | 27 |
+| last180d | 2026-06-02 | 3 | 64 | 42 | 2 | 5 | 73 |
+| 360d | 2025-12-04 | 6 | 141 | 49 | 5 | 7 | 146 |
+| last720d | 2024-12-09 | 13 | 285 | 49 | 21 | 24 | 300 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tessera--v0.51.0--darwin-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--darwin-amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
-| [tessera--v0.51.0--darwin-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--darwin-arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
-| [tessera--v0.51.0--linux-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
-| [tessera--v0.51.0--linux-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
-| [tessera--v0.51.0--linux-armv7.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera--v0.51.0--linux-armv7.tar.gz) | 20.4 MiB | `native/linux/arm` |
-| [tessera_0.51.0_checksums.txt](https://github.com/wtfutil/wtf/releases/download/v0.51.0/tessera_0.51.0_checksums.txt) | 999 B | `other` |
-| [wtf_0.51.0_darwin_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_darwin_amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
-| [wtf_0.51.0_darwin_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_darwin_arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
-| [wtf_0.51.0_linux_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
-| [wtf_0.51.0_linux_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
-| [wtf_0.51.0_linux_armv6.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.0/wtf_0.51.0_linux_armv6.tar.gz) | 20.5 MiB | `native/linux/arm` |
+| [tessera--v0.51.1--linux-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
+| [tessera--v0.51.1--linux-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
+| [tessera--v0.51.1--linux-armv7.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-armv7.tar.gz) | 20.4 MiB | `native/linux/arm` |
+| [tessera--v0.51.1--macos-amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
+| [tessera--v0.51.1--macos-arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
+| [tessera_0.51.1_checksums.txt](https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera_0.51.1_checksums.txt) | 997 B | `other` |
+| [wtf_0.51.1_darwin_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_amd64.tar.gz) | 22.2 MiB | `native/darwin/x64` |
+| [wtf_0.51.1_darwin_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_arm64.tar.gz) | 20.6 MiB | `native/darwin/arm64` |
+| [wtf_0.51.1_linux_amd64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_amd64.tar.gz) | 21.7 MiB | `native/linux/x64` |
+| [wtf_0.51.1_linux_arm64.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
+| [wtf_0.51.1_linux_armv6.tar.gz](https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_armv6.tar.gz) | 20.5 MiB | `native/linux/arm` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for wtf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:45:28Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:32:33Z._
