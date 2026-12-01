@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 22768267,
       "digest": "sha256:9d09dbf1e33d10d569b2e2c3bb560ceb28031f1fda930efea35dd95130497570",
-      "download_count": 19,
+      "download_count": 27,
       "created_at": "2026-11-28T21:52:48Z",
       "updated_at": "2026-11-28T21:52:51Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 20449458,
       "digest": "sha256:f81276856728a83742e98c282ad979ebfbe59fc37f06ee676a0332735f0fc9fe",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-28T21:52:49Z",
       "updated_at": "2026-11-28T21:52:51Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 21436296,
       "digest": "sha256:03940f029f0fc51e39c4a37d5fc5d94451e2c2b0c87a0d60316e7e228ad51a29",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T21:52:49Z",
       "updated_at": "2026-11-28T21:52:51Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-armv7.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23300721,
       "digest": "sha256:a6b6fb957a4210220c5c7677359e49512100b9dc60ded6eac66640e7beed751d",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-28T21:52:48Z",
       "updated_at": "2026-11-28T21:52:51Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21616005,
       "digest": "sha256:faef784e9dfab69509c4347d56ca987e3798d7b439f5275b7225fd9db3e7e956",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-28T21:52:51Z",
       "updated_at": "2026-11-28T21:52:53Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 997,
       "digest": "sha256:95c9f04457e6ebcf3f9d1d286dccda1fa30f68fff578e92f282f6fbe16da30dd",
-      "download_count": 8,
+      "download_count": 14,
       "created_at": "2026-11-28T21:52:54Z",
       "updated_at": "2026-11-28T21:52:54Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera_0.51.1_checksums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 23300721,
       "digest": "sha256:33c2d1d7a665d2e968c18b54e11a535dca3f562ba22fdfaa0edf7bfe8bfb66c6",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-28T21:52:53Z",
       "updated_at": "2026-11-28T21:52:55Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 21616015,
       "digest": "sha256:735c0b89a3da62c7394c0b5eba9c69ee297086f101a5d2f1bc08b0a822c0b66c",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-11-28T21:52:51Z",
       "updated_at": "2026-11-28T21:52:53Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_darwin_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22768239,
       "digest": "sha256:f03eadc5b3db8036aa62163339e938a765fcbb5b035c6e52b52b1c4f6d187d32",
-      "download_count": 150,
+      "download_count": 237,
       "created_at": "2026-11-28T21:52:51Z",
       "updated_at": "2026-11-28T21:52:53Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20449460,
       "digest": "sha256:20a89329da8bf03deabf5b16d70f271eb79acb678dfb5259b43a10ef0c8dab71",
-      "download_count": 16,
+      "download_count": 22,
       "created_at": "2026-11-28T21:52:51Z",
       "updated_at": "2026-11-28T21:52:53Z",
       "browser_download_url": "https://github.com/wtfutil/wtf/releases/download/v0.51.1/wtf_0.51.1_linux_arm64.tar.gz"
