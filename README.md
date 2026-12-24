@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,178 · **Forks**: 866 · **Open issues**: 586 · **Contributors**: 170
+- **Stars**: 17,177 · **Forks**: 866 · **Open issues**: 586 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1103 · **Open PRs**: 54 · **Closed issues**: 541 · **Open issues**: 45 · **Commits**: 3757
+- **Releases**: 80 · **Merged PRs**: 1103 · **Open PRs**: 60 · **Closed issues**: 541 · **Open issues**: 45 · **Commits**: 3757
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 7 | 9 | 0 | 0 | 16 |
-| last60d | 2026-10-24 | 1 | 10 | 9 | 0 | 0 | 16 |
-| 90d | 2026-09-24 | 2 | 20 | 10 | 2 | 1 | 32 |
-| last180d | 2026-06-26 | 3 | 68 | 47 | 3 | 4 | 60 |
-| 360d | 2025-12-28 | 5 | 135 | 54 | 6 | 6 | 135 |
-| last720d | 2025-01-02 | 13 | 291 | 54 | 22 | 23 | 306 |
+| 30d | 2026-11-24 | 1 | 7 | 16 | 0 | 0 | 16 |
+| last60d | 2026-10-25 | 1 | 8 | 16 | 0 | 0 | 16 |
+| 90d | 2026-09-25 | 2 | 20 | 17 | 2 | 1 | 32 |
+| last180d | 2026-06-27 | 3 | 61 | 54 | 3 | 4 | 60 |
+| 360d | 2025-12-29 | 5 | 135 | 60 | 6 | 6 | 135 |
+| last720d | 2025-01-03 | 13 | 291 | 60 | 22 | 23 | 306 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for wtf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:28:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:38:33Z._
